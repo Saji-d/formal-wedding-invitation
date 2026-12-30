@@ -1,263 +1,86 @@
 <div align="center">
+  <img src="assets/banner.svg" alt="formal-invitation banner" width="100%">
 
-# 🤍 Sajid & Dilruba — Formal Wedding Invitation 🤍
+  <p><code>Formal edition of the digital wedding invitation written for family and relatives.</code></p>
 
-### A premium digital wedding invitation thoughtfully crafted for relatives, elders, and traditional guests with elegance, simplicity, and timeless design.
-
-<p align="center">
-  <a href="https://sajid-dilruba-wedding-invitation.vercel.app/">
-    <img src="https://img.shields.io/badge/🌐_Live_Formal_Website-Visit_Now-D4AF37?style=for-the-badge" />
-  </a>
-  <a href="https://github.com/Saji-d/formal-wedding-invitation">
-    <img src="https://img.shields.io/badge/📦_Repository-GitHub-800020?style=for-the-badge" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Next.js-16-black?style=flat-square&logo=nextdotjs" />
-  <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react" />
-  <img src="https://img.shields.io/badge/TypeScript-Ready-3178C6?style=flat-square&logo=typescript" />
-  <img src="https://img.shields.io/badge/TailwindCSS-v4-38BDF8?style=flat-square&logo=tailwindcss" />
-  <img src="https://img.shields.io/badge/Framer_Motion-Animations-FF0055?style=flat-square" />
-  <img src="https://img.shields.io/badge/Deployed_on-Vercel-black?style=flat-square&logo=vercel" />
-</p>
-
----
-
-# 💍 Wedding Ceremony
-
-### 🗓 Date
-
-**17 July 2026**
-
-### 🕛 Time
-
-**7:00 PM onwards (After Maghrib Prayer)**
-
-### 📍 Occasion
-
-**Wedding Ceremony (Nikah & Wedding Celebration)**
-
----
-
-*"With gratitude to Allah, we warmly invite you to join us as we begin our new journey together and celebrate this blessed occasion."*
-
+  <a href="https://sajid-dilruba-wedding-invitation.vercel.app/"><img src="https://img.shields.io/badge/LIVE_SITE-open-6366f1?style=for-the-badge&labelColor=0B0E1A&logo=vercel&logoColor=8b7cf6" alt="Live site"></a>
+  <img src="https://img.shields.io/badge/REPO-private-8b7cf6?style=for-the-badge&labelColor=0B0E1A&logo=github&logoColor=8b7cf6" alt="Private repository">
+  <br>
+  <img src="https://img.shields.io/badge/Next.js-16-0B0E1A?style=flat-square&logo=nextdotjs&logoColor=8b7cf6" alt="Next.js">
+  <img src="https://img.shields.io/badge/React-19-0B0E1A?style=flat-square&logo=react&logoColor=8b7cf6" alt="React">
+  <img src="https://img.shields.io/badge/TypeScript-5-0B0E1A?style=flat-square&logo=typescript&logoColor=8b7cf6" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-4-0B0E1A?style=flat-square&logo=tailwindcss&logoColor=8b7cf6" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/Framer_Motion-12-0B0E1A?style=flat-square&logo=framer&logoColor=8b7cf6" alt="Framer Motion">
 </div>
 
----
+<img src="assets/divider.svg" alt="" width="100%">
 
-# 🌹 About The Project
+## ◈ Overview
 
-This website was designed as a dedicated digital wedding invitation for **Sajid & Dilruba**.
+The same invitation, re-worded in a more formal tone for family and relatives. It keeps the opening screen, hero, quotes, blessing, scratch card, countdown, love story, events, venue, RSVP and guest wishes, but drops the photo gallery, so it is lighter to load.
 
-Created especially for relatives, elders, and family guests, this edition presents all essential wedding information in a clean, elegant, and easy-to-navigate experience.
+It is a sibling of [my-wedding-invitation](https://github.com/Saji-d/my-wedding-invitation) and shares its stack and design language (burgundy, gold and ivory with Great Vibes and Playfair Display). Content comes from a single typed config file, `src/config/wedding.ts`.
 
-Unlike the luxury storytelling edition, this version focuses on ceremony details, RSVP, venue information, and Islamic blessings while maintaining the same premium visual identity.
+<div align="center">
+  <img src="docs/preview.webp" alt="Design preview from the main invitation" width="70%">
+  <br><sub>Preview of the shared visual style, taken from the main invitation.</sub>
+</div>
 
----
+<img src="assets/divider.svg" alt="" width="100%">
 
-# ✨ Features
+## ◈ Page Flow
 
-### 🤍 Elegant Wedding Landing Page
-
-A graceful welcome experience inspired by traditional wedding invitations.
-
-### 🕌 Ceremony Information
-
-Clearly presented wedding date, schedule, and important event details.
-
-### 📝 RSVP Management
-
-Simple attendance confirmation for invited guests.
-
-### 📍 Venue Directions
-
-Integrated Google Maps navigation for convenient travel.
-
-### 🌸 Interactive Invitation Reveal
-
-Elegant scratch card experience before entering the invitation.
-
-### ✨ Islamic Blessings
-
-Beautiful Quranic verses and meaningful Islamic messages throughout the invitation.
-
-### 🌸 Ambient Petal Animation
-
-Subtle floating petals creating a calm and elegant atmosphere.
-
-### 📱 Fully Responsive
-
-Optimized for desktop, tablet, and mobile devices.
-
-### ⚡ Smooth Animations
-
-Premium transitions powered by modern web technologies.
-
----
-
-# 🎨 Design Philosophy
-
-The invitation follows a refined luxury wedding aesthetic while emphasizing simplicity and tradition.
-
-### Color Palette
-
-| Color | Purpose |
-|--------|---------|
-| Burgundy | Elegance |
-| Gold | Celebration |
-| Champagne | Warmth |
-| Ivory | Timeless Beauty |
-
-### Typography
-
-- Great Vibes
-- Playfair Display
-- Cormorant Garamond
-
-Together they create a graceful and traditional wedding presentation.
-
----
-
-# 🛠 Tech Stack
-
-## Frontend
-
-- Next.js 16
-- React 19
-- TypeScript
-- Tailwind CSS v4
-
-## Animation
-
-- Framer Motion
-- GSAP
-
-## UI
-
-- React Icons
-
-## Deployment
-
-- Vercel
-
----
-
-# 🚀 Getting Started
-
-Clone the repository
-
-```bash
-git clone https://github.com/Saji-d/formal-wedding-invitation.git
+```mermaid
+flowchart LR
+    OPEN[OpeningScreen] --> H[Hero]
+    H --> Q[Quotes]
+    Q --> B[IslamicBlessing]
+    B --> S[ScratchCard]
+    S --> C[Countdown]
+    C --> L[LoveStory]
+    L --> EV[Events]
+    EV --> V[Venue]
+    V --> R[RSVP]
+    R --> G[GuestWishes]
+    G --> CL[Closing]
+    R -->|POST| GF[(Google Forms)]
 ```
 
-Move into the project
+<img src="assets/divider.svg" alt="" width="100%">
 
-```bash
-cd formal-wedding-invitation
-```
+## ◈ Tech Stack
 
-Install dependencies
+| Layer | Technologies |
+|---|---|
+| Framework | Next.js 16 (App Router), React 19, TypeScript |
+| Styling and motion | Tailwind CSS 4, Framer Motion |
+| Utilities | date-fns, react-icons |
+| Hosting | Vercel |
+
+<img src="assets/divider.svg" alt="" width="100%">
+
+## ◈ Getting Started
 
 ```bash
 npm install
+npm run dev      # http://localhost:3000
+npm run build
+npm run lint
 ```
 
-Run locally
+No environment variables are required. Edit `src/config/wedding.ts` to change the content.
 
-```bash
-npm run dev
-```
+<img src="assets/divider.svg" alt="" width="100%">
 
-Visit
+## ◈ Author
 
-```
-http://localhost:3000
-```
+**Sajidur Rahman Sajid**: Full-Stack Developer and AI engineer from Dhaka.
 
----
+<p>
+  <a href="https://www.sajidur.me"><img src="https://img.shields.io/badge/Portfolio-0B0E1A?style=flat-square&logo=googlechrome&logoColor=9B8CFA" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/sajidur-rahman-sajid/"><img src="https://img.shields.io/badge/LinkedIn-0B0E1A?style=flat-square&logo=linkedin&logoColor=8B7CF6" alt="LinkedIn"></a>
+  <a href="https://github.com/Saji-d"><img src="https://img.shields.io/badge/GitHub-0B0E1A?style=flat-square&logo=github&logoColor=EEF0FA" alt="GitHub"></a>
+  <a href="mailto:sajid.stem@gmail.com"><img src="https://img.shields.io/badge/Email-0B0E1A?style=flat-square&logo=gmail&logoColor=9B8CFA" alt="Email"></a>
+</p>
 
-# 📂 Project Structure
-
-```text
-src/
-├── app/
-├── components/
-│   ├── layout/
-│   ├── sections/
-│   └── ui/
-├── config/
-└── public/
-```
-
----
-
-# 📱 Responsive Experience
-
-Designed with a mobile-first philosophy.
-
-- Mobile friendly
-- Tablet optimized
-- Desktop immersive
-- Fast loading
-- Accessible for guests of all ages
-
----
-
-# ❤️ A Note From Us
-
-Dear Family and Friends,
-
-Your prayers, love, and blessings mean the world to us.
-
-It would be our greatest honor to have your presence as we celebrate this beautiful milestone in our lives.
-
-We look forward to sharing this blessed occasion with you.
-
-**With Love**
-
-## Sajid & Dilruba
-
----
-
-# 🔗 Related Projects
-
-## 💖 Luxury Wedding Invitation
-
-https://github.com/Saji-d/my-wedding-invitation
-
-Live Website
-
-https://sajid-weds-dilruba.vercel.app/
-
----
-
-## 🤍 Formal Wedding Invitation
-
-https://github.com/Saji-d/formal-wedding-invitation
-
-Live Website
-
-https://sajid-dilruba-wedding-invitation.vercel.app/
-
----
-
-## 🎉 Reception Invitation
-
-Repository
-
-https://github.com/Saji-d/sajid-dilruba-reception
-
-Live Website
-
-https://sajid-dilruba-reception.vercel.app/
-
----
-
-<div align="center">
-
-## ✨ Crafted with Love, Faith & Celebration 🤍
-
-**© 2026 Sajid & Dilruba Formal Wedding Invitation**
-
-</div>
+<sub>Built with love for a very special day.</sub>
